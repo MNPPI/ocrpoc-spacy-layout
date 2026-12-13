@@ -135,6 +135,9 @@ macos = [
 ]
 
 [tool.uv]
+# MNPPI 14-day release-age soak. Relative durations need uv >= 0.9.17
+# (CI installs latest via astral-sh/setup-uv; that is >= 0.13.10).
+exclude-newer = "14 days"
 # mail-parser ==4.6.3 for Dependabot alerts #88–#92 (locked 4.4.0 via
 # docling-slim). Exact pin: later 4.x releases exist, including 4.11.0.
 # REMOVE when the lockfile resolves ==4.6.3 without this pin and those
